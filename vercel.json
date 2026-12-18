@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "functions": {
+    "app.py": {
+      "maxDuration": 60,
+      "memory": 1024
+    }
+  }
+}
